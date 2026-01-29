@@ -1,0 +1,181 @@
+/* Reset */
+img{
+  max-width:100%;
+  height:auto;
+  display:block;
+}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+
+}
+/* Google Font */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.work-sans-font{
+  font-family:"work sans",sans-serif;
+}
+/* common utilities */
+.container{
+  max-width:1440px;
+  margin:0 auto;
+  padding: 0 20px;
+
+}
+.display-flex{
+  display:flex;
+}
+.text-gray{
+  color:#424242;
+
+}
+.text-light-gray{
+  color:#727272;
+
+}
+.text-primary{
+  color:#FF900E;
+}
+.section-title{
+  font-size:2.8rem;
+  font-weight:700;
+}
+.btn-primary{
+  background-color:#FF900E;
+  color:#fff;
+  padding:16px 24px;
+  border:none;
+  border-radius:8px;
+  font-size:1.1rem;
+  cursor:pointer;
+}
+/* header */
+.bg-light{
+  background-color:rgba(255,244,231,1);
+}
+.navbar{
+  justify-content:space-between;
+  align-items:center;
+  padding:30px 0;
+}
+.nav-links{
+  gap:30px;
+
+}
+.nav-items{
+  list-style:none;
+}
+.nav-link{
+  text-decoration:none;
+  font-weight:500;
+}
+.brand{
+  font-size:3rem;
+  font-weight:700;
+}
+/* banner */
+.banner{
+  text-align:center;
+
+}
+.banner-content{
+  max-width:850px;
+  margin: 0 auto 40px;
+}
+.banner-title{
+  font-size:4rem;
+  margin-bottom:20px;
+}
+/* team section */
+.teams{
+  gap:80px;
+  align-items:center;
+  margin-top:130px;
+}
+.team-image {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:24px;
+}
+.our-features{
+  max-width:500px;
+}
+/* Features */
+.features{
+  gap:90px;
+  margin-top:130px;
+
+}
+.feature-border{
+  border-left:5px solid #FF900E;
+  padding-left:20px;
+}
+.feature-card{
+  background-color:#fff;
+  padding:30px;
+  margin-top:20px;
+  border-radius:8px;
+  box-shadow:0 4px 30px rgba(0,0,0,0.1);
+}
+.exparience-badge{
+  background-color:#FF900E;
+  color:white;
+  padding:30px;
+  border-radius:8px;
+  border:none;
+  margin-top:-80px;
+}
+/* some facts */
+.fact-card{
+  border:1px solid #FF900E;
+  width:200px;
+  height:200px;
+  border-radius:8px;
+  text-align:center;
+  align-items:center;
+  justify-content:center;
+}
+.facts-container{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+}
+/* sponsors system */
+.sponsor-companies{
+  display:grid;
+  grid-template-columns: repeat(5,1fr);
+  align-items:center;
+  gap:24px;
+}
+.sponsor-info{
+  max-width:540px;
+  margin:50px auto;
+  text-align:center;
+}
+.sponsor-companies img{
+  filter:grayscale(100%);
+}
+/* footer */
+.footer{
+  text-align:center;
+  padding:30px;
+  margin-top:100px;
+  background-color:rgba(255,244,231,1);
+}
+/* responsive */
+@media screen and (max-width:576px){
+  .navbar,.nav-links,.teams,.features{
+    flex-direction:column;
+  }
+  .team-img-container,.facts-container,.sponsor-companies{
+    grid-template-columns:1fr;
+    justify-items:center;
+  }
+  .banner img{
+    margin:0 auto;
+  }
+}
+  
+  
